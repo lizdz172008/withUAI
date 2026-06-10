@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report · WithU AI</title>
+  <meta name="description" content="A report form about a harm incident — for yourself or for someone else. Anonymous, sensitive, and at your own pace.">
+  <meta name="theme-color" content="#7355A0">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Report · WithU AI">
+  <meta property="og:description" content="A sensitive and anonymous report form — for yourself or for someone you know.">
+  <meta property="og:image" content="_uploads/ai_343a22907edccf35.jpg">
+  <meta property="og:url" content="report-en.html">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/webp" href="_uploads/IMG_1808.webp">
+  <link rel="stylesheet" href="styles.css">
+  <script>(function(){try{var t=localStorage.getItem("blog_theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+
+  <link rel="canonical" href="report-en.html">
+  <link rel="alternate" hreflang="he" href="report.html">
+  <link rel="alternate" hreflang="en" href="report-en.html">
+  <link rel="alternate" hreflang="ar" href="report-ar.html">
+  <link rel="alternate" hreflang="ru" href="report-ru.html">
+  <link rel="alternate" hreflang="x-default" href="report.html">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="nav-start">
+        <a href="main.html" class="nav-logo" aria-label="WithU AI — Home">
+          <img src="_uploads/IMG_1808.webp" alt="WithU AI logo">
+          <span>WithU AI</span>
+        </a>
+        <details class="lang-switcher">
+          <summary aria-label="Language">
+            <svg class="lang-globe" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>
+            </svg>
+            <span class="lang-code">EN</span>
+            <svg class="lang-chevron" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </summary>
+          <ul class="lang-menu" role="menu">
+            <li><a href="report.html" lang="he" hreflang="he">עברית</a></li>
+            <li><a href="report-en.html" lang="en" hreflang="en" aria-current="true">English</a></li>
+            <li><a href="report-ar.html" lang="ar" hreflang="ar">العربية</a></li>
+            <li><a href="report-ru.html" lang="ru" hreflang="ru">Русский</a></li>
+          </ul>
+        </details>
+        <button class="theme-toggle" id="siteThemeToggle" type="button" aria-label="Toggle theme" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        </button>
+      </div>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="primaryNav"><span></span></button>
+      <ul class="nav-links" id="primaryNav">
+        <li><a href="main-en.html">Home</a></li>
+        <li><a href="about-en.html">About</a></li>
+        <li><a href="contact-en.html">Contact</a></li>
+        <li><a href="blog/main.html">Blog</a></li>
+        <li><a href="report-en.html" class="nav-cta active">Report</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero hero-small" style="background-image: url('_uploads/ai_343a22907edccf35.jpg');">
+    <div class="halo halo-purple halo-drift" style="width: 360px; height: 360px; top: -100px; inset-inline-start: -100px;"></div>
+    <div class="halo halo-rose halo-drift" style="width: 300px; height: 300px; bottom: -80px; inset-inline-end: -80px; animation-delay: -12s;"></div>
+    <div class="container hero-content">
+      <h1>Report</h1>
+      <p>The first step is always the hardest. We are here so that you are not alone in it. At your own pace, with no unnecessary questions.</p>
+    </div>
+  </section>
+
+  <!-- ===== WHY THIS PAGE ===== -->
+  <section>
+    <div class="container">
+      <div class="card reveal" style="max-width: 760px; margin: 0 auto 3rem; padding: 32px 40px; text-align: center;">
+        <h3 style="margin-bottom: 0.6rem;">What happens when you press &quot;Start&quot;?</h3>
+        <p style="color: var(--text-muted);">We will start with one short question — is this report about you, or about someone else. Based on your choice, the form will adapt and take you through a few short screens. Everything is anonymous, you can stop at any point, and we will not share any details with anyone without your permission.</p>
+      </div>
+
+      <!-- ===== FUNNEL ===== -->
+      <div class="funnel-shell reveal" data-funnel>
+        <div class="progress" aria-label="Progress"></div>
+
+        <!-- STEP 0 — INTRO (always shown) -->
+        <div class="funnel-page active" data-flow="all" data-page="intro">
+          <h2>Who is this report about?</h2>
+          <p>Choose the right option. Then we will ask follow-up questions — at your own pace.</p>
+          <div class="choice-grid choice-grid-lg" data-field="report">
+            <label class="choice choice-lg">
+              <span class="choice-dot"></span>
+              <span class="choice-content">
+                <span class="choice-title">This report is about me</span>
+                <span class="choice-sub">I was harmed or experienced the harm myself</span>
+              </span>
+              <input type="radio" name="report_intro" value="myself">
+            </label>
+            <label class="choice choice-lg">
+              <span class="choice-dot"></span>
+              <span class="choice-content">
+                <span class="choice-title">This report is about someone else</span>
+                <span class="choice-sub">I am reporting harm to someone I know</span>
+              </span>
+              <input type="radio" name="report_intro" value="somebodyelse">
+            </label>
+          </div>
+          <div class="funnel-actions">
+            <span></span>
+            <button type="button" class="btn btn-primary btn-arrow" data-funnel-next data-requires="report">Continue</button>
+          </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- ===== MYSELF FLOW ========================= -->
+        <!-- ============================================ -->
+
+        <!-- MYSELF STEP 1 -->
+        <div class="funnel-page" data-flow="myself">
+          <h2>What is closest to what you are going through?</h2>
+          <p>There is no right answer. Choose what feels closest — you can change it later.</p>
+          <div class="choice-grid" data-field="situation">
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="situation" value="fake_image_circulated">A fake image of me was created and shared</label>
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="situation" value="threats">Someone is threatening to publish such an image</label>
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="situation" value="bullying">I am suffering from bullying in real life or online</label>
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="situation" value="exploring">I just want to understand what to do if this happens</label>
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="situation" value="other">Something else</label>
+          </div>
+          <div class="funnel-actions">
+            <button type="button" class="btn btn-ghost" data-funnel-back>← Back</button>
+            <button type="button" class="btn btn-primary btn-arrow" data-funnel-next data-requires="situation">Continue</button>
+          </div>
+        </div>
+
+        <!-- MYSELF STEP 2 -->
+        <div class="funnel-page" data-flow="myself">
+          <h2>When did it happen?</h2>
+          <p>The timing helps the bot suggest suitable steps — but no need to be exact.</p>
+          <div class="choice-grid" data-field="when">
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="when" value="now">Happening now or in the last few hours</label>
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="when" value="days">In the last few days</label>
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="when" value="weeks">In the last few weeks</label>
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="when" value="long_ago">Longer ago</label>
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="when" value="not_sure">Not sure</label>
+          </div>
+          <div class="funnel-actions">
+            <button type="button" class="btn btn-ghost" data-funnel-back>← Back</button>
+            <button type="button" class="btn btn-primary btn-arrow" data-funnel-next data-requires="when">Continue</button>
+          </div>
+        </div>
+
+        <!-- MYSELF STEP 3 -->
+        <div class="funnel-page" data-flow="myself">
+          <h2>What kind of support feels right for you now?</h2>
+          <p>You can change this at any time during the conversation.</p>
+          <div class="choice-grid" data-field="support">
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="support" value="listen">Just for someone to listen</label>
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="support" value="next_steps">Practical steps — takedown, reporting, coping</label>
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="support" value="legal">To understand my legal rights</label>
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="support" value="talk_adult">How to approach a parent, counselor, or another adult</label>
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="support" value="unsure">Not sure — we will see as we go</label>
+          </div>
+          <div class="funnel-actions">
+            <button type="button" class="btn btn-ghost" data-funnel-back>← Back</button>
+            <button type="button" class="btn btn-primary btn-arrow" data-funnel-next data-requires="support">Continue</button>
+          </div>
+        </div>
+
+        <!-- MYSELF STEP 4 -->
+        <div class="funnel-page" data-flow="myself">
+          <h2>How shall we continue from here?</h2>
+          <p>You can start the conversation immediately. If you would like us to get back to you, leave an email — or skip the field entirely.</p>
+          <form data-funnel-submit data-flow-form="myself">
+            <div class="form-group">
+              <label for="follow_email">Email for follow-up <span class="optional">(optional)</span></label>
+              <input id="follow_email" name="follow_email" type="email" placeholder="name@example.com" autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="anything_else">Anything you would like to tell the bot in advance? <span class="optional">(optional)</span></label>
+              <textarea id="anything_else" name="anything_else" rows="3" placeholder="One sentence, or nothing. Both are fine."></textarea>
+            </div>
+            <div class="funnel-actions">
+              <button type="button" class="btn btn-ghost" data-funnel-back>← Back</button>
+              <button type="submit" class="btn btn-primary">Send</button>
+            </div>
+            <p class="form-privacy" style="margin-top: 1.4rem;">We do not share these answers. They help the bot open up at your pace.</p>
+          </form>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- ===== SOMEBODYELSE FLOW =================== -->
+        <!-- ============================================ -->
+
+        <!-- OTHER STEP 1 — relationship to the bullied -->
+        <div class="funnel-page" data-flow="somebodyelse">
+          <h2>What is your relationship to the affected person?</h2>
+          <p>We want to understand the context. Choose what fits best.</p>
+          <div class="choice-grid" data-field="relationship">
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="relationship" value="parent">Parent</label>
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="relationship" value="sibling">Sibling or family member</label>
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="relationship" value="friend">Friend or classmate</label>
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="relationship" value="teacher">Teacher, counselor or educator</label>
+            <label class="choice"><span class="choice-dot"></span><input type="radio" name="relationship" value="other">Other relationship</label>
+          </div>
+          <div class="funnel-actions">
+            <button type="button" class="btn btn-ghost" data-funnel-back>← Back</button>
+            <button type="button" class="btn btn-primary btn-arrow" data-funnel-next data-requires="relationship">Continue</button>
+          </div>
+        </div>
+
+        <!-- OTHER STEP 2 — about the victim -->
+        <div class="funnel-page" data-flow="somebodyelse">
+          <h2>Who is the affected person?</h2>
+          <p>If some details are unknown, you can leave fields blank. Anything you share helps us help.</p>
+          <form class="flow-fields" data-flow-fields="somebodyelse_victim">
+            <div class="form-group">
+              <label for="victim_name">Name of the affected person</label>
+              <input id="victim_name" name="victim_name" type="text" placeholder="First name or full name" autocomplete="off">
+            </div>
+            <div class="form-row two-col">
+              <div class="form-group">
+                <label for="victim_age">Age <span class="optional">(optional)</span></label>
+                <input id="victim_age" name="victim_age" type="number" min="3" max="120" placeholder="Age in years" autocomplete="off">
+              </div>
+              <div class="form-group">
+                <label for="victim_grade">Class / grade <span class="optional">(optional)</span></label>
+                <input id="victim_grade" name="victim_grade" type="text" placeholder="e.g., 7th grade" autocomplete="off">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="victim_notes">Additional details about the affected person <span class="optional">(optional)</span></label>
+              <textarea id="victim_notes" name="victim_notes" rows="3" placeholder="Anything you want us to know — emotional state, visible difficulties, background."></textarea>
+            </div>
+          </form>
+          <div class="funnel-actions">
+            <button type="button" class="btn btn-ghost" data-funnel-back>← Back</button>
+            <button type="button" class="btn btn-primary btn-arrow" data-funnel-next data-requires-field="victim_name">Continue</button>
+          </div>
+        </div>
+
+        <!-- OTHER STEP 3 — about the bully -->
+        <div class="funnel-page" data-flow="somebodyelse">
+          <h2>Who is the bully?</h2>
+          <p>Same here — what you have is enough. If unknown, you can write &quot;unknown&quot;.</p>
+          <form class="flow-fields" data-flow-fields="somebodyelse_bully">
+            <div class="form-group">
+              <label for="bully_name">Name of the bully <span class="optional">(if known)</span></label>
+              <input id="bully_name" name="bully_name" type="text" placeholder="First name, full name, or nickname" autocomplete="off">
+            </div>
+            <div class="form-row two-col">
+              <div class="form-group">
+                <label for="bully_age">Estimated age <span class="optional">(optional)</span></label>
+                <input id="bully_age" name="bully_age" type="text" placeholder="e.g., 8th grade or 14" autocomplete="off">
+              </div>
+              <div class="form-group">
+                <label for="bully_count">How many bullies are involved?</label>
+                <select id="bully_count" name="bully_count">
+                  <option value="">-- Select --</option>
+                  <option value="1">One</option>
+                  <option value="2-3">2–3</option>
+                  <option value="group">A whole group</option>
+                  <option value="unknown">Unknown</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="bully_notes">Additional details about the bully <span class="optional">(optional)</span></label>
+              <textarea id="bully_notes" name="bully_notes" rows="3" placeholder="Relationship to the affected person, whether it is recurring, whether the bully has been spoken to."></textarea>
+            </div>
+          </form>
+          <div class="funnel-actions">
+            <button type="button" class="btn btn-ghost" data-funnel-back>← Back</button>
+            <button type="button" class="btn btn-primary btn-arrow" data-funnel-next>Continue</button>
+          </div>
+        </div>
+
+        <!-- OTHER STEP 4 — details about the bullying -->
+        <div class="funnel-page" data-flow="somebodyelse">
+          <h2>What is happening? Tell us about the bullying</h2>
+          <p>Write freely — every detail helps. You do not have to be a lawyer; just describe it.</p>
+          <form class="flow-fields" data-flow-fields="somebodyelse_acts">
+            <div class="form-group">
+              <label for="bullying_type">Type of harm</label>
+              <select id="bullying_type" name="bullying_type">
+                <option value="">-- Select --</option>
+                <option value="verbal">Verbal bullying — insults, humiliation</option>
+                <option value="physical">Physical bullying — hitting, pushing</option>
+                <option value="cyber">Cyberbullying — messages, posts</option>
+                <option value="exclusion">Ostracism, social exclusion</option>
+                <option value="fake_content">Fake content, staged images, AI</option>
+                <option value="threats">Threats</option>
+                <option value="mixed">A combination of several</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-row two-col">
+              <div class="form-group">
+                <label for="bullying_frequency">Frequency</label>
+                <select id="bullying_frequency" name="bullying_frequency">
+                  <option value="">-- Select --</option>
+                  <option value="one_time">One time</option>
+                  <option value="sometimes">From time to time</option>
+                  <option value="weekly">Several times a week</option>
+                  <option value="daily">Almost every day</option>
+                  <option value="unknown">Unknown</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="bullying_duration">Duration</label>
+                <select id="bullying_duration" name="bullying_duration">
+                  <option value="">-- Select --</option>
+                  <option value="just_started">Just started</option>
+                  <option value="weeks">A few weeks</option>
+                  <option value="months">A few months</option>
+                  <option value="year_plus">A year or more</option>
+                  <option value="unknown">Unknown</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="bullying_description">Description of what happened</label>
+              <textarea id="bullying_description" name="bullying_description" rows="5" placeholder="Tell us what is happening — what you saw, what you heard, what was said to you. The more you share, the better we can help."></textarea>
+            </div>
+            <div class="form-group">
+              <label for="evidence">Is there documentation or evidence? <span class="optional">(optional)</span></label>
+              <textarea id="evidence" name="evidence" rows="2" placeholder="e.g., screenshots, messages, witnesses. No need to attach now — just mention."></textarea>
+            </div>
+          </form>
+          <div class="funnel-actions">
+            <button type="button" class="btn btn-ghost" data-funnel-back>← Back</button>
+            <button type="button" class="btn btn-primary btn-arrow" data-funnel-next data-requires-field="bullying_description">Continue</button>
+          </div>
+        </div>
+
+        <!-- OTHER STEP 5 — location -->
+        <div class="funnel-page" data-flow="somebodyelse">
+          <h2>Where is this happening?</h2>
+          <p>Location details help us connect you to the right people — if you choose so.</p>
+          <form class="flow-fields" data-flow-fields="somebodyelse_location">
+            <div class="form-row two-col">
+              <div class="form-group">
+                <label for="city">City / town</label>
+                <input id="city" name="city" type="text" placeholder="e.g., Tel Aviv, Haifa, Jerusalem" autocomplete="address-level2">
+              </div>
+              <div class="form-group">
+                <label for="school_name">School name</label>
+                <input id="school_name" name="school_name" type="text" placeholder="Full name of the institution" autocomplete="off">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="location_context">Where mainly is it happening?</label>
+              <select id="location_context" name="location_context">
+                <option value="">-- Select --</option>
+                <option value="school_class">In class</option>
+                <option value="school_yard">In the schoolyard / hallways</option>
+                <option value="on_way">On the way to and from school</option>
+                <option value="online">On social media / chat groups</option>
+                <option value="outside">Outside — park, shopping mall, other</option>
+                <option value="mixed">In several places</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="school_notified">Does the school know?</label>
+              <select id="school_notified" name="school_notified">
+                <option value="">-- Select --</option>
+                <option value="not_yet">Not yet</option>
+                <option value="informally">It has been mentioned, but not formally</option>
+                <option value="formally">Formally reported</option>
+                <option value="formal_no_action">Reported but no action taken</option>
+                <option value="unknown">Unknown</option>
+              </select>
+            </div>
+          </form>
+          <div class="funnel-actions">
+            <button type="button" class="btn btn-ghost" data-funnel-back>← Back</button>
+            <button type="button" class="btn btn-primary btn-arrow" data-funnel-next data-requires-field="city,school_name">Continue</button>
+          </div>
+        </div>
+
+        <!-- OTHER STEP 6 — reporter contact -->
+        <div class="funnel-page" data-flow="somebodyelse">
+          <h2>Your contact details — the reporter</h2>
+          <p>How can we reach you if we need clarifications? We promise your identity will never be exposed in any public publication.</p>
+
+          <div class="privacy-callout">
+            <div class="privacy-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/></svg>
+            </div>
+            <div>
+              <strong>Promise: your identity will be kept in complete confidence.</strong>
+              <p>The details you share with us are used only by our team handling the report. They will not be passed on to the school, the bully's parents, or any other party without your explicit consent. Your identity will not be published in any way.</p>
+            </div>
+          </div>
+
+          <form data-funnel-submit data-flow-form="somebodyelse">
+            <div class="form-row two-col">
+              <div class="form-group">
+                <label for="reporter_name">Your full name</label>
+                <input id="reporter_name" name="reporter_name" type="text" placeholder="First name and last name" autocomplete="name" required>
+              </div>
+              <div class="form-group">
+                <label for="reporter_phone">Phone</label>
+                <input id="reporter_phone" name="reporter_phone" type="tel" placeholder="050-1234567" autocomplete="tel" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="reporter_email">Email</label>
+              <input id="reporter_email" name="reporter_email" type="email" placeholder="name@example.com" autocomplete="email" required>
+            </div>
+            <div class="form-group">
+              <label for="reporter_role">How would you like us to contact you?</label>
+              <select id="reporter_role" name="reporter_role">
+                <option value="">-- Select --</option>
+                <option value="phone">Phone</option>
+                <option value="email">Email</option>
+                <option value="whatsapp">WhatsApp</option>
+                <option value="any">Any way works</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="reporter_notes">Anything else important for us to know? <span class="optional">(optional)</span></label>
+              <textarea id="reporter_notes" name="reporter_notes" rows="3" placeholder="Concerns, more context, what you would like to happen."></textarea>
+            </div>
+            <label class="consent">
+              <input type="checkbox" name="consent" value="yes" required>
+              <span>I confirm that the details are accurate to the best of my knowledge, and understand that my identity will be kept confidential.</span>
+            </label>
+            <div class="funnel-actions">
+              <button type="button" class="btn btn-ghost" data-funnel-back>← Back</button>
+              <button type="submit" class="btn btn-primary">Submit the report</button>
+            </div>
+            <p class="form-privacy" style="margin-top: 1.4rem;">Your privacy is protected. Your identity will not be exposed or published — ever.</p>
+          </form>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- ===== RESULT (shared) ===================== -->
+        <!-- ============================================ -->
+        <div class="funnel-page" data-flow="all" data-page="result">
+          <div class="funnel-result">
+            <div class="heart-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 8.6a5.2 5.2 0 0 0-8.5-3.9 5.2 5.2 0 0 0-8.5 3.9c0 4.1 4.4 7.4 8.5 10.9 4.1-3.5 8.5-6.8 8.5-10.9z"/></svg>
+            </div>
+            <h2>Your report has been received</h2>
+            <p data-result-text>The first step has been taken. Our team is seeing your report now and will get back to you soon. Thank you for your courage and trust.</p>
+            <a href="main-en.html" class="btn btn-primary btn-back-home" data-fade-nav>Back to home</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ===== WHAT TO EXPECT ===== -->
+      <div class="what-next-grid">
+        <div class="card reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/></svg>
+          </div>
+          <h3>Nothing is shared</h3>
+          <p>We do not tell anyone what you said. Not your parents, not your school.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <h3>Available 24/7</h3>
+          <p>The bot is here at night, midweek, Saturday morning. No schedule, no queue.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+          </div>
+          <h3>You can stop at any time</h3>
+          <p>Closing the page = end of the report. No saved backups, no &quot;come back&quot;, no pressure.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRINTABLE POSTER SECTION ===== -->
+  <section class="poster-section" aria-labelledby="poster-heading">
+    <div class="container">
+      <div class="poster-card reveal">
+        <div class="poster-card-content">
+          <span class="poster-eyebrow">A tool for schools and educational institutions</span>
+          <h2 id="poster-heading">A poster to print and hang at school</h2>
+          <p class="poster-lead">
+            We have prepared a designed poster, ready to print in A4 size, that you can hang in hallways, classrooms, teachers' rooms, or on the notice board.
+            The poster invites any teen experiencing harm, bullying, or online distress — to scan a QR code and receive immediate, anonymous, and safe help.
+          </p>
+          <ul class="poster-features">
+            <li>
+              <span class="poster-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM18 14h3M14 18h3M18 21v-3"/></svg>
+              </span>
+              <div>
+                <strong>Built-in QR code</strong>
+                <span>Leads directly to our anonymous report form.</span>
+              </div>
+            </li>
+            <li>
+              <span class="poster-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>
+              </span>
+              <div>
+                <strong>Ready to print in one click</strong>
+                <span>Designed A4 format, suitable for home or office printers.</span>
+              </div>
+            </li>
+            <li>
+              <span class="poster-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/></svg>
+              </span>
+              <div>
+                <strong>Sensitive, non-judgmental language</strong>
+                <span>An inviting tone, speaking to teens at eye level.</span>
+              </div>
+            </li>
+          </ul>
+
+          <button type="button" class="btn-print" id="printPosterBtn" aria-label="Print the poster">
+            <span class="btn-print-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 9V3h12v6"/>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                <rect x="6" y="14" width="12" height="8" rx="1"/>
+                <path d="M9 18h6M9 21h6"/>
+              </svg>
+            </span>
+            <span class="btn-print-text">
+              <span class="btn-print-title">Print the poster</span>
+              <span class="btn-print-sub">Open print dialog · A4 · ready to hang</span>
+            </span>
+          </button>
+
+          <p class="poster-tip">Tip: in the print dialog, make sure the page size is set to A4 and that "print backgrounds" is enabled for the best result.</p>
+        </div>
+
+        <div class="poster-preview" aria-hidden="true">
+          <div class="poster-preview-page">
+            <span class="poster-preview-eyebrow">WithU AI</span>
+            <h3 class="poster-preview-title">If you feel alone against bullying —<br>you are not alone.</h3>
+            <p class="poster-preview-sub">Scan the code and get immediate help. Anonymous. Safe. At your own pace.</p>
+            <div class="poster-preview-qr">
+              <img src="_uploads/pasted-1778962163842-0.png" alt="">
+            </div>
+            <span class="poster-preview-url">qkffbubirjkz.mrrobot.co.il</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRINTABLE POSTER (only visible when printing via the button) ===== -->
+  <div class="print-poster" id="printPoster" aria-hidden="true">
+    <div class="print-poster-inner">
+      <header class="print-poster-header">
+        <div class="print-poster-brand">
+          <img src="_uploads/IMG_1808.webp" alt="WithU AI">
+          <span>WithU AI</span>
+        </div>
+        <span class="print-poster-eyebrow">Digital first aid · 24/7</span>
+      </header>
+
+      <main class="print-poster-body">
+        <h1 class="print-poster-title">If you or someone you know<br>is a victim of bullying —</h1>
+        <h2 class="print-poster-subtitle">Scan the code and get immediate help.</h2>
+
+        <div class="print-poster-qr-wrap">
+          <div class="print-poster-qr">
+            <img src="_uploads/pasted-1778962163842-0.png" alt="QR code for anonymous reporting">
+          </div>
+          <p class="print-poster-qr-caption">Scan with your phone camera</p>
+        </div>
+
+        <p class="print-poster-promise">
+          The conversation is anonymous · no details shared · any hour of the day<br>
+          We are here to listen, to help, and to give you real tools to cope.
+        </p>
+
+        <ul class="print-poster-points">
+          <li>Harm online or at school</li>
+          <li>Threats, fake images, ostracism</li>
+          <li>Emotional support and practical steps</li>
+        </ul>
+      </main>
+
+      <footer class="print-poster-footer">
+        <span>WithU AI · qkffbubirjkz.mrrobot.co.il</span>
+        <span>Online emergency in Israel: line 105 · open 24/7</span>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="_uploads/IMG_1808.webp" alt="WithU AI">
+          <p>WithU AI · digital first aid for teens harmed by AI-generated fake images. Discreet, anonymous, non-judgmental.</p>
+          <div class="footer-hotline">
+            <strong>Online emergency in Israel</strong>
+            <span>Line 105 · open 24/7 for online harm</span>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="main-en.html">Home</a></li>
+            <li><a href="about-en.html">About</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact-en.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Privacy & boundaries</h4>
+          <ul>
+            <li><a href="privacy-en.html">Privacy policy</a></li>
+            <li><a href="about-en.html">What the bot is not</a></li>
+            <li><a href="faq.html">How data is stored</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>For adults</h4>
+          <ul>
+            <li><a href="contact-en.html">For parents and teachers</a></li>
+            <li><a href="about-en.html">For youth workers</a></li>
+            <li><a href="contact-en.html">Partnerships</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-privacy">Your conversation is anonymous · we do not store identifying details unless you chose to provide them.</p>
+       </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      var btn = document.getElementById('printPosterBtn');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        document.body.classList.add('printing-poster');
+        var cleanup = function () {
+          document.body.classList.remove('printing-poster');
+          window.removeEventListener('afterprint', cleanup);
+        };
+        window.addEventListener('afterprint', cleanup);
+        setTimeout(function () { window.print(); }, 50);
+      });
+    })();
+  </script>
+<script src="_ext/mrrobot.co.il/assets/js/virtual-assistant.js" defer></script>
+</body>
+</html>

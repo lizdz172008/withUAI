@@ -1,0 +1,114 @@
+PAGE  [1] main.html
+ASSET [5] _uploads/ai_b46126c0dd08f412.jpg
+ASSET [6] _uploads/IMG_1808.webp
+CSS   [7] styles.css
+PAGE  [8] main-en.html
+PAGE  [9] main-ar.html
+PAGE  [10] main-ru.html
+PAGE  [11] about.html
+PAGE  [12] contact.html
+PAGE  [13] healing.html
+PAGE  [14] blog/main.html
+PAGE  [15] report.html
+ASSET [16] _uploads/pasted-1779286919603-0.png
+PAGE  [17] faq.html
+PAGE  [18] privacy.html
+ASSET [19] script.js
+ASSET [20] _ext/mrrobot.co.il/assets/js/virtual-assistant.js
+CSS   [21] _ext/fonts.googleapis.com/css2/index.a9691764.html
+ASSET [22] _uploads/pillar_1.webp
+ASSET [23] _uploads/pillar_2.webp
+ASSET [24] _uploads/pillar_3.webp
+ASSET [25] _uploads/pillar_4.webp
+PAGE  [26] about-en.html
+PAGE  [27] contact-en.html
+PAGE  [28] healing-en.html
+PAGE  [29] report-en.html
+PAGE  [30] faq-en.html
+PAGE  [31] privacy-en.html
+PAGE  [32] about-ar.html
+PAGE  [33] contact-ar.html
+PAGE  [34] healing-ar.html
+PAGE  [35] report-ar.html
+PAGE  [36] faq-ar.html
+PAGE  [37] privacy-ar.html
+PAGE  [38] about-ru.html
+PAGE  [39] contact-ru.html
+PAGE  [40] healing-ru.html
+PAGE  [41] report-ru.html
+PAGE  [42] faq-ru.html
+PAGE  [43] privacy-ru.html
+ASSET [44] _uploads/ai_05edf6bba44e0cc5.jpg
+ASSET [45] _uploads/ai_52bd1263f5bcf515.jpg
+CSS   [46] healing.css
+ASSET [47] healing.js
+XML   [48] blog/feed.xml
+CSS   [51] _ext/fonts.googleapis.com/css2/index.adfd0f07.html
+CSS   [52] blog/assets/style.css
+CSS   [53] _ext/cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism.min.css
+CSS   [54] _ext/cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.min.css
+PAGE  [55] blog/category/general/main.html
+PAGE  [56] blog/article/school-bags-after-hard-school-day/main.html
+ASSET [57] _uploads/article_118.webp
+PAGE  [58] blog/article/help-friend-bullying-stay-connected/main.html
+ASSET [59] _uploads/article_117.webp
+PAGE  [60] blog/article/mahi-berionut-bareshet-ma-laasot/main.html
+ASSET [61] _uploads/article_116.webp
+PAGE  [62] blog/article/konfliktim-vs-bullying-guide/main.html
+ASSET [63] _uploads/article_115.webp
+ASSET [64] blog/assets/script.js
+ASSET [65] _ext/cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js
+ASSET [66] _ext/cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/autoloader/prism-autoloader.min.js
+ASSET [67] _uploads/ai_343a22907edccf35.jpg
+ASSET [68] _uploads/pasted-1778962163842-0.png
+ASSET [69] _ext/fonts.gstatic.com/s/assistant/v24/2sDPZGJYnIjSi6H75xkZZE1I0yCmYzzQtuZnEGE.ttf
+ASSET [70] _ext/fonts.gstatic.com/s/assistant/v24/2sDPZGJYnIjSi6H75xkZZE1I0yCmYzzQttRnEGE.ttf
+ASSET [71] _ext/fonts.gstatic.com/s/assistant/v24/2sDPZGJYnIjSi6H75xkZZE1I0yCmYzzQtjhgEGE.ttf
+ASSET [72] _ext/fonts.gstatic.com/s/assistant/v24/2sDPZGJYnIjSi6H75xkZZE1I0yCmYzzQtgFgEGE.ttf
+ASSET [73] _ext/fonts.gstatic.com/s/assistant/v24/2sDPZGJYnIjSi6H75xkZZE1I0yCmYzzQtmZgEGE.ttf
+ASSET [74] _ext/fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf
+ASSET [75] _ext/fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf
+ASSET [76] _ext/fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf
+ASSET [77] _ext/fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf
+ASSET [78] _ext/fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYMZg.ttf
+ASSET [79] _ext/fonts.gstatic.com/s/notosansarabic/v33/nwpxtLGrOAZMl5nJ_wfgRg3DrWFZWsnVBJ_sS6tlqHHFlhQ5l3sQWIHPqzCfyGyvuw.ttf
+ASSET [80] _ext/fonts.gstatic.com/s/notosansarabic/v33/nwpxtLGrOAZMl5nJ_wfgRg3DrWFZWsnVBJ_sS6tlqHHFlhQ5l3sQWIHPqzCf-myvuw.ttf
+ASSET [81] _ext/fonts.gstatic.com/s/notosansarabic/v33/nwpxtLGrOAZMl5nJ_wfgRg3DrWFZWsnVBJ_sS6tlqHHFlhQ5l3sQWIHPqzCfFmuvuw.ttf
+ASSET [82] _ext/fonts.gstatic.com/s/notosansarabic/v33/nwpxtLGrOAZMl5nJ_wfgRg3DrWFZWsnVBJ_sS6tlqHHFlhQ5l3sQWIHPqzCfL2uvuw.ttf
+ASSET [83] _ext/fonts.gstatic.com/s/notosansarabic/v33/nwpxtLGrOAZMl5nJ_wfgRg3DrWFZWsnVBJ_sS6tlqHHFlhQ5l3sQWIHPqzCfSGuvuw.ttf
+ASSET [84] _ext/fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf
+ASSET [85] _ext/fonts.gstatic.com/s/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKxjPQ.ttf
+CSS   [86] _ext/fonts.googleapis.com/css2/index.37b77142.html
+PAGE  [87] blog/tag/תיקים-לבית-ספר/main.html
+PAGE  [88] blog/tag/תיק-לנוער/main.html
+PAGE  [89] blog/tag/תיק-לילדים/main.html
+PAGE  [90] blog/tag/תיק-נוח/main.html
+PAGE  [91] blog/tag/סידור-תיק/main.html
+PAGE  [92] blog/tag/בריונות-בבית-הספר/main.html
+PAGE  [93] blog/tag/תמיכה-חברתית/main.html
+PAGE  [94] blog/tag/בדידות-חברתית/main.html
+PAGE  [95] blog/tag/חברות-בטוחה/main.html
+PAGE  [96] blog/tag/עזרה-רגשית/main.html
+PAGE  [97] blog/tag/בריונות-ברשת/main.html
+PAGE  [98] blog/tag/בטיחות-דיגיטלית/main.html
+PAGE  [99] blog/tag/דיווח-ל-105/main.html
+PAGE  [100] blog/tag/הטרדה-מקוונת/main.html
+PAGE  [101] blog/tag/הגנה-על-חשבונות/main.html
+PAGE  [102] blog/tag/סוגי-קונפליקטים/main.html
+PAGE  [103] blog/tag/אלימות-מילולית/main.html
+PAGE  [104] blog/tag/התמודדות-עם-בריונות/main.html
+PAGE  [105] blog/tag/זיהוי-בריונות/main.html
+ASSET [106] _ext/fonts.gstatic.com/s/assistant/v24/2sDPZGJYnIjSi6H75xkZZE1I0yCmYzzQtrhnEGE.ttf
+ASSET [107] _ext/fonts.gstatic.com/s/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8-qxjPQ.ttf
+
+==================== SUMMARY ====================
+fetched attempts : 107
+pages saved      : 53
+assets saved     : 49
+errors           : 5
+   ! HTTP 404  https://qkffbubirjkz.mrrobot.co.il/sitemap.xml
+   ! HTTP 404  https://qkffbubirjkz.mrrobot.co.il/sitemap_index.xml
+   ! HTTP 404  https://qkffbubirjkz.mrrobot.co.il/robots.txt
+   ! HTTP 404  https://fonts.googleapis.com
+   ! HTTP 404  https://fonts.gstatic.com
+DONE
